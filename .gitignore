@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+.venv/
+venv/
+env/
+
+# Local Vector Index & Uploaded Data
+faiss_index/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
